@@ -3,4 +3,4 @@
 ## Organização
 
 - `Materiais-Compartilhados/`: materiais para compartilhar.
-- `Codigos/Python/`: códigos de programação em Python.
+- `Codigos/`: pasta para colocarmos nossos códigos escritos 
